@@ -1,0 +1,4 @@
+<%= form_with url: book_conversations_path(@book), method: :post do |f| %>
+  <%= f.submit "Start Chat", class: "hidden" %>
+<% end %>
+<script>document.forms[0].submit();</script>
